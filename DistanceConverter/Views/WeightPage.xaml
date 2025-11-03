@@ -4,6 +4,50 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="DistanceConverter.Views.WeightPage">
     <ContentPage.Content>
-        <Label Text="Weight" />
+        <Grid Padding="20,40,20,20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="auto" />
+                <ColumnDefinition Width="15" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto" /> <!-- Row 0 -->
+                <RowDefinition Height="20" /> <!-- Row 1 -->
+                <RowDefinition Height="auto" /> <!-- Row 2 -->
+                <RowDefinition Height="20" /> <!-- Row 3 --> 
+                <RowDefinition Height="auto" /> <!-- Row 4 -->
+                <RowDefinition Height="20" /> <!-- Row 5 -->
+                <RowDefinition Height="auto" /> <!-- Row 6 -->
+                <RowDefinition Height="20" /> <!-- Row 7 -->
+                <RowDefinition Height="auto" /> <!-- Row 8 -->
+                <RowDefinition Height="20" /> <!-- Row 9 --> 
+                <RowDefinition Height="auto" /> <!-- Row 10 -->
+                <RowDefinition Height="20" /> <!-- Row 11 -->
+                <RowDefinition Height="auto" /> <!-- Row 12 -->
+                <RowDefinition Height="20" /> <!-- Row 13 -->
+                <RowDefinition Height="auto" /> <!-- Row 14 -->
+                
+            </Grid.RowDefinitions>
+            
+            <Label Grid.Row="2" Grid.Column="0" VerticalOptions="Center" HorizontalTextAlignment="End" Text="Kilograms" />
+            <Entry Grid.Row="2" Grid.Column="2" x:Name="txtKilograms" Keyboard="Numeric" TextChanged="TxtKilograms_OnTextChanged" />
+            
+            <Label Grid.Row="4" Grid.Column="0" VerticalOptions="Center" HorizontalTextAlignment="End" Text="Pounds" />
+            <Entry Grid.Row="4" Grid.Column="2" x:Name="txtPounds" Keyboard="Numeric" TextChanged="TxtPounds_OnTextChanged" />
+                
+            <Label Grid.Row="6" Grid.Column="0" VerticalOptions="Center" HorizontalTextAlignment="End" Text="Grams" />
+            <Entry Grid.Row="6" Grid.Column="2" x:Name="txtGrams" Keyboard="Numeric" TextChanged="TxtGrams_OnTextChanged" />
+            
+            <Label Grid.Row="8" Grid.Column="0" VerticalOptions="Center" HorizontalTextAlignment="End" Text="Ounces" />
+            <Entry Grid.Row="8" Grid.Column="2" x:Name="txtOunces" Keyboard="Numeric" TextChanged="TxtOunces_OnTextChanged" />
+            
+           
+            <StackLayout Orientation="Horizontal" Grid.Row="14" Grid.Column="0" Grid.ColumnSpan="3">
+                <Button Text="Clear" HorizontalOptions="FillAndExpand" Margin="5,0" Clicked="Clear_OnClicked"/>
+                <Button Text="Convert" HorizontalOptions="FillAndExpand" Margin="5,0" Clicked="Convert_OnClicked" />
+            </StackLayout>
+            
+            
+        </Grid>
     </ContentPage.Content>
 </ContentPage>
